@@ -1,11 +1,19 @@
 {
-    "version": 2,
-    "builds": [
-      { "src": "server.mjs", "use": "@vercel/node" }
-    ],
-    "routes": [
-      { "src": "/images/(.*)", "dest": "/public/images/$1" },
-      { "src": "/(.*)", "dest": "/server.mjs" }
-    ]
-  }
-  
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.mjs",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/images/(.*)",
+      "dest": "/public/images/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/server.mjs"
+    }
+  ]
+}
